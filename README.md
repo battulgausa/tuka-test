@@ -1,2 +1,2 @@
 # tuka-test
-TUKA-AI test repo
+TUKA-AI v1.0 test repo
